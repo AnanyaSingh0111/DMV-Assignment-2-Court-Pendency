@@ -1,0 +1,930 @@
+[
+  {
+    "state": "A&N Islands",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": null,
+      "exclusive_pocso": null
+    },
+    "pending": {
+      "rape_combined": null,
+      "pocso_combined": null,
+      "pocso_exclusive": null,
+      "total": null
+    },
+    "disposed": {
+      "2023": null,
+      "2024": null,
+      "2025": null
+    },
+    "conviction_rate": {
+      "2023": null,
+      "2024": null,
+      "2025": null
+    },
+    "since_inception": {
+      "instituted": 0.0,
+      "disposed": 0.0
+    },
+    "central_share_released_cr": 0.0
+  },
+  {
+    "state": "Andhra Pradesh",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 16.0,
+      "exclusive_pocso": 16.0
+    },
+    "pending": {
+      "rape_combined": 0.0,
+      "pocso_combined": 0.0,
+      "pocso_exclusive": 5487.0,
+      "total": 5487.0
+    },
+    "disposed": {
+      "2023": 2368.0,
+      "2024": 2138.0,
+      "2025": 2701.0
+    },
+    "conviction_rate": {
+      "2023": 3.97,
+      "2024": 5.19,
+      "2025": 5.55
+    },
+    "since_inception": {
+      "instituted": 13790.0,
+      "disposed": 7487.0
+    },
+    "central_share_released_cr": 1.8
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": null,
+      "exclusive_pocso": null
+    },
+    "pending": {
+      "rape_combined": null,
+      "pocso_combined": null,
+      "pocso_exclusive": null,
+      "total": null
+    },
+    "disposed": {
+      "2023": null,
+      "2024": null,
+      "2025": null
+    },
+    "conviction_rate": {
+      "2023": null,
+      "2024": null,
+      "2025": null
+    },
+    "since_inception": {
+      "instituted": 0.0,
+      "disposed": 0.0
+    },
+    "central_share_released_cr": 0.0
+  },
+  {
+    "state": "Assam",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 17.0,
+      "exclusive_pocso": 17.0
+    },
+    "pending": {
+      "rape_combined": 0.0,
+      "pocso_combined": 0.0,
+      "pocso_exclusive": 6783.0,
+      "total": 6783.0
+    },
+    "disposed": {
+      "2023": 2300.0,
+      "2024": 2685.0,
+      "2025": 2393.0
+    },
+    "conviction_rate": {
+      "2023": 16.7,
+      "2024": 35.0,
+      "2025": 21.0
+    },
+    "since_inception": {
+      "instituted": 15378.0,
+      "disposed": 8943.0
+    },
+    "central_share_released_cr": 41.6246347
+  },
+  {
+    "state": "Bihar",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 54.0,
+      "exclusive_pocso": 48.0
+    },
+    "pending": {
+      "rape_combined": 1912.0,
+      "pocso_combined": 2700.0,
+      "pocso_exclusive": 19318.0,
+      "total": 23930.0
+    },
+    "disposed": {
+      "2023": 4464.0,
+      "2024": 4556.0,
+      "2025": 5836.0
+    },
+    "conviction_rate": {
+      "2023": 17.29,
+      "2024": 14.51,
+      "2025": 9.65
+    },
+    "since_inception": {
+      "instituted": 35691.0,
+      "disposed": 17232.0
+    },
+    "central_share_released_cr": 92.8270849
+  },
+  {
+    "state": "Chandigarh",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 1.0,
+      "exclusive_pocso": 0.0
+    },
+    "pending": {
+      "rape_combined": 61.0,
+      "pocso_combined": 128.0,
+      "pocso_exclusive": 0.0,
+      "total": 189.0
+    },
+    "disposed": {
+      "2023": 128.0,
+      "2024": 73.0,
+      "2025": 131.0
+    },
+    "conviction_rate": {
+      "2023": 67.0,
+      "2024": 16.92,
+      "2025": 18.5
+    },
+    "since_inception": {
+      "instituted": 588.0,
+      "disposed": 374.0
+    },
+    "central_share_released_cr": 0.1875
+  },
+  {
+    "state": "Chhattisgarh",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 15.0,
+      "exclusive_pocso": 11.0
+    },
+    "pending": {
+      "rape_combined": 14.0,
+      "pocso_combined": 89.0,
+      "pocso_exclusive": 1009.0,
+      "total": 1112.0
+    },
+    "disposed": {
+      "2023": 1450.0,
+      "2024": 1365.0,
+      "2025": 1410.0
+    },
+    "conviction_rate": {
+      "2023": 16.88,
+      "2024": 23.69,
+      "2025": 14.01
+    },
+    "since_inception": {
+      "instituted": 8167.0,
+      "disposed": 6428.0
+    },
+    "central_share_released_cr": 26.1129092
+  },
+  {
+    "state": "Delhi",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 16.0,
+      "exclusive_pocso": 11.0
+    },
+    "pending": {
+      "rape_combined": 896.0,
+      "pocso_combined": 0.0,
+      "pocso_exclusive": 2334.0,
+      "total": 3230.0
+    },
+    "disposed": {
+      "2023": 756.0,
+      "2024": 833.0,
+      "2025": 819.0
+    },
+    "conviction_rate": {
+      "2023": 24.94,
+      "2024": 8.59,
+      "2025": 10.92
+    },
+    "since_inception": {
+      "instituted": 6278.0,
+      "disposed": 2718.0
+    },
+    "central_share_released_cr": 26.10682
+  },
+  {
+    "state": "Goa",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 1.0,
+      "exclusive_pocso": 0.0
+    },
+    "pending": {
+      "rape_combined": 89.0,
+      "pocso_combined": 66.0,
+      "pocso_exclusive": 0.0,
+      "total": 155.0
+    },
+    "disposed": {
+      "2023": 23.0,
+      "2024": 51.0,
+      "2025": 49.0
+    },
+    "conviction_rate": {
+      "2023": 39.0,
+      "2024": 9.69,
+      "2025": 18.75
+    },
+    "since_inception": {
+      "instituted": 271.0,
+      "disposed": 116.0
+    },
+    "central_share_released_cr": 1.7555593
+  },
+  {
+    "state": "Gujarat",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 35.0,
+      "exclusive_pocso": 24.0
+    },
+    "pending": {
+      "rape_combined": 775.0,
+      "pocso_combined": 677.0,
+      "pocso_exclusive": 3405.0,
+      "total": 4857.0
+    },
+    "disposed": {
+      "2023": 4275.0,
+      "2024": 4228.0,
+      "2025": 3790.0
+    },
+    "conviction_rate": {
+      "2023": 7.42,
+      "2024": 9.53,
+      "2025": 9.34
+    },
+    "since_inception": {
+      "instituted": 21931.0,
+      "disposed": 16616.0
+    },
+    "central_share_released_cr": 43.3795089
+  },
+  {
+    "state": "Haryana",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 18.0,
+      "exclusive_pocso": 14.0
+    },
+    "pending": {
+      "rape_combined": 301.0,
+      "pocso_combined": 890.0,
+      "pocso_exclusive": 3497.0,
+      "total": 4688.0
+    },
+    "disposed": {
+      "2023": 2094.0,
+      "2024": 1911.0,
+      "2025": 1779.0
+    },
+    "conviction_rate": {
+      "2023": 15.52,
+      "2024": 40.5,
+      "2025": 17.0
+    },
+    "since_inception": {
+      "instituted": 12507.0,
+      "disposed": 8087.0
+    },
+    "central_share_released_cr": 33.39324
+  },
+  {
+    "state": "Himachal Pradesh",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 6.0,
+      "exclusive_pocso": 3.0
+    },
+    "pending": {
+      "rape_combined": 48.0,
+      "pocso_combined": 194.0,
+      "pocso_exclusive": 297.0,
+      "total": 539.0
+    },
+    "disposed": {
+      "2023": 299.0,
+      "2024": 432.0,
+      "2025": 306.0
+    },
+    "conviction_rate": {
+      "2023": 25.04,
+      "2024": 8.24,
+      "2025": 15.5
+    },
+    "since_inception": {
+      "instituted": 2050.0,
+      "disposed": 1407.0
+    },
+    "central_share_released_cr": 14.3082422
+  },
+  {
+    "state": "Jammu & Kashmir",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 4.0,
+      "exclusive_pocso": 2.0
+    },
+    "pending": {
+      "rape_combined": 158.0,
+      "pocso_combined": 0.0,
+      "pocso_exclusive": 324.0,
+      "total": 482.0
+    },
+    "disposed": {
+      "2023": 41.0,
+      "2024": 112.0,
+      "2025": 102.0
+    },
+    "conviction_rate": {
+      "2023": 6.0,
+      "2024": 4.5,
+      "2025": 4.44
+    },
+    "since_inception": {
+      "instituted": 808.0,
+      "disposed": 311.0
+    },
+    "central_share_released_cr": 10.319434
+  },
+  {
+    "state": "Jharkhand",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 0.0,
+      "exclusive_pocso": 0.0
+    },
+    "pending": {
+      "rape_combined": 0.0,
+      "pocso_combined": 0.0,
+      "pocso_exclusive": 0.0,
+      "total": 0.0
+    },
+    "disposed": {
+      "2023": 2189.0,
+      "2024": 2313.0,
+      "2025": 979.0
+    },
+    "conviction_rate": {
+      "2023": 21.2,
+      "2024": 14.78,
+      "2025": 20.8
+    },
+    "since_inception": {
+      "instituted": 13324.0,
+      "disposed": 9114.0
+    },
+    "central_share_released_cr": 20.49482
+  },
+  {
+    "state": "Karnataka",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 30.0,
+      "exclusive_pocso": 16.0
+    },
+    "pending": {
+      "rape_combined": 165.0,
+      "pocso_combined": 1904.0,
+      "pocso_exclusive": 3247.0,
+      "total": 5316.0
+    },
+    "disposed": {
+      "2023": 3713.0,
+      "2024": 3553.0,
+      "2025": 3260.0
+    },
+    "conviction_rate": {
+      "2023": 12.54,
+      "2024": 8.1,
+      "2025": 7.04
+    },
+    "since_inception": {
+      "instituted": 19251.0,
+      "disposed": 14031.0
+    },
+    "central_share_released_cr": 44.1430425
+  },
+  {
+    "state": "Kerala",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 55.0,
+      "exclusive_pocso": 14.0
+    },
+    "pending": {
+      "rape_combined": 1068.0,
+      "pocso_combined": 3764.0,
+      "pocso_exclusive": 1576.0,
+      "total": 6408.0
+    },
+    "disposed": {
+      "2023": 7044.0,
+      "2024": 6324.0,
+      "2025": 4998.0
+    },
+    "conviction_rate": {
+      "2023": 9.9,
+      "2024": 13.0,
+      "2025": 14.51
+    },
+    "since_inception": {
+      "instituted": 32494.0,
+      "disposed": 26202.0
+    },
+    "central_share_released_cr": 81.0612611
+  },
+  {
+    "state": "Madhya Pradesh",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 67.0,
+      "exclusive_pocso": 56.0
+    },
+    "pending": {
+      "rape_combined": 2411.0,
+      "pocso_combined": 409.0,
+      "pocso_exclusive": 7828.0,
+      "total": 10648.0
+    },
+    "disposed": {
+      "2023": 8130.0,
+      "2024": 6152.0,
+      "2025": 5374.0
+    },
+    "conviction_rate": {
+      "2023": 27.45,
+      "2024": 14.5,
+      "2025": 23.32
+    },
+    "since_inception": {
+      "instituted": 42826.0,
+      "disposed": 32113.0
+    },
+    "central_share_released_cr": 127.2935845
+  },
+  {
+    "state": "Maharashtra",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 38.0,
+      "exclusive_pocso": 0.0
+    },
+    "pending": {
+      "rape_combined": 7939.0,
+      "pocso_combined": 30535.0,
+      "pocso_exclusive": 0.0,
+      "total": 38474.0
+    },
+    "disposed": {
+      "2023": 6811.0,
+      "2024": 3716.0,
+      "2025": 1009.0
+    },
+    "conviction_rate": {
+      "2023": 10.55,
+      "2024": 6.07,
+      "2025": 22.22
+    },
+    "since_inception": {
+      "instituted": 21034.0,
+      "disposed": 20744.0
+    },
+    "central_share_released_cr": 49.6744797
+  },
+  {
+    "state": "Manipur",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 2.0,
+      "exclusive_pocso": 0.0
+    },
+    "pending": {
+      "rape_combined": 0.0,
+      "pocso_combined": 30.0,
+      "pocso_exclusive": 0.0,
+      "total": 30.0
+    },
+    "disposed": {
+      "2023": 48.0,
+      "2024": 45.0,
+      "2025": 47.0
+    },
+    "conviction_rate": {
+      "2023": 21.86,
+      "2024": 7.0,
+      "2025": 64.7
+    },
+    "since_inception": {
+      "instituted": 243.0,
+      "disposed": 194.0
+    },
+    "central_share_released_cr": 4.0004399
+  },
+  {
+    "state": "Meghalaya",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 5.0,
+      "exclusive_pocso": 5.0
+    },
+    "pending": {
+      "rape_combined": 0.0,
+      "pocso_combined": 0.0,
+      "pocso_exclusive": 1167.0,
+      "total": 1167.0
+    },
+    "disposed": {
+      "2023": 135.0,
+      "2024": 265.0,
+      "2025": 164.0
+    },
+    "conviction_rate": {
+      "2023": 58.49,
+      "2024": 45.0,
+      "2025": 52.78
+    },
+    "since_inception": {
+      "instituted": 1830.0,
+      "disposed": 733.0
+    },
+    "central_share_released_cr": 7.53855
+  },
+  {
+    "state": "Mizoram",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 3.0,
+      "exclusive_pocso": 1.0
+    },
+    "pending": {
+      "rape_combined": 4.0,
+      "pocso_combined": 39.0,
+      "pocso_exclusive": 40.0,
+      "total": 83.0
+    },
+    "disposed": {
+      "2023": 60.0,
+      "2024": 73.0,
+      "2025": 62.0
+    },
+    "conviction_rate": {
+      "2023": 14.14,
+      "2024": 33.5,
+      "2025": 58.5
+    },
+    "since_inception": {
+      "instituted": 344.0,
+      "disposed": 269.0
+    },
+    "central_share_released_cr": 9.3932812
+  },
+  {
+    "state": "Nagaland",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 1.0,
+      "exclusive_pocso": 0.0
+    },
+    "pending": {
+      "rape_combined": 4.0,
+      "pocso_combined": 47.0,
+      "pocso_exclusive": 0.0,
+      "total": 51.0
+    },
+    "disposed": {
+      "2023": 6.0,
+      "2024": 11.0,
+      "2025": 12.0
+    },
+    "conviction_rate": {
+      "2023": 24.0,
+      "2024": 25.0,
+      "2025": 80.0
+    },
+    "since_inception": {
+      "instituted": 127.0,
+      "disposed": 68.0
+    },
+    "central_share_released_cr": 1.857666
+  },
+  {
+    "state": "Odisha",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 44.0,
+      "exclusive_pocso": 23.0
+    },
+    "pending": {
+      "rape_combined": 927.0,
+      "pocso_combined": 1894.0,
+      "pocso_exclusive": 6028.0,
+      "total": 8849.0
+    },
+    "disposed": {
+      "2023": 5153.0,
+      "2024": 5747.0,
+      "2025": 5066.0
+    },
+    "conviction_rate": {
+      "2023": 13.32,
+      "2024": 10.63,
+      "2025": 8.43
+    },
+    "since_inception": {
+      "instituted": 29319.0,
+      "disposed": 20254.0
+    },
+    "central_share_released_cr": 77.6979099
+  },
+  {
+    "state": "Puducherry",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 1.0,
+      "exclusive_pocso": 1.0
+    },
+    "pending": {
+      "rape_combined": 0.0,
+      "pocso_combined": 0.0,
+      "pocso_exclusive": 242.0,
+      "total": 242.0
+    },
+    "disposed": {
+      "2023": 44.0,
+      "2024": 78.0,
+      "2025": 72.0
+    },
+    "conviction_rate": {
+      "2023": 17.0,
+      "2024": 17.94,
+      "2025": 19.0
+    },
+    "since_inception": {
+      "instituted": 380.0,
+      "disposed": 162.0
+    },
+    "central_share_released_cr": 1.1562364
+  },
+  {
+    "state": "Punjab",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 12.0,
+      "exclusive_pocso": 3.0
+    },
+    "pending": {
+      "rape_combined": 279.0,
+      "pocso_combined": 653.0,
+      "pocso_exclusive": 439.0,
+      "total": 1371.0
+    },
+    "disposed": {
+      "2023": 1502.0,
+      "2024": 1127.0,
+      "2025": 1277.0
+    },
+    "conviction_rate": {
+      "2023": 12.46,
+      "2024": 47.19,
+      "2025": 23.0
+    },
+    "since_inception": {
+      "instituted": 6716.0,
+      "disposed": 5265.0
+    },
+    "central_share_released_cr": 21.56472
+  },
+  {
+    "state": "Rajasthan",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 45.0,
+      "exclusive_pocso": 30.0
+    },
+    "pending": {
+      "rape_combined": 50.0,
+      "pocso_combined": 783.0,
+      "pocso_exclusive": 2647.0,
+      "total": 3480.0
+    },
+    "disposed": {
+      "2023": 4213.0,
+      "2024": 4288.0,
+      "2025": 4415.0
+    },
+    "conviction_rate": {
+      "2023": 22.6,
+      "2024": 18.29,
+      "2025": 16.58
+    },
+    "since_inception": {
+      "instituted": 24324.0,
+      "disposed": 19432.0
+    },
+    "central_share_released_cr": 114.6965
+  },
+  {
+    "state": "Tamil Nadu",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 20.0,
+      "exclusive_pocso": 20.0
+    },
+    "pending": {
+      "rape_combined": 0.0,
+      "pocso_combined": 0.0,
+      "pocso_exclusive": 8832.0,
+      "total": 8832.0
+    },
+    "disposed": {
+      "2023": 1861.0,
+      "2024": 2670.0,
+      "2025": 2211.0
+    },
+    "conviction_rate": {
+      "2023": 28.5,
+      "2024": 25.82,
+      "2025": 31.35
+    },
+    "since_inception": {
+      "instituted": 15433.0,
+      "disposed": 10199.0
+    },
+    "central_share_released_cr": 36.2385713
+  },
+  {
+    "state": "Telangana",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 36.0,
+      "exclusive_pocso": 0.0
+    },
+    "pending": {
+      "rape_combined": 324.0,
+      "pocso_combined": 8584.0,
+      "pocso_exclusive": 0.0,
+      "total": 8908.0
+    },
+    "disposed": {
+      "2023": 1720.0,
+      "2024": 2499.0,
+      "2025": 2567.0
+    },
+    "conviction_rate": {
+      "2023": 7.12,
+      "2024": 7.0,
+      "2025": 20.21
+    },
+    "since_inception": {
+      "instituted": 20161.0,
+      "disposed": 11379.0
+    },
+    "central_share_released_cr": 30.9784915
+  },
+  {
+    "state": "Tripura",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 3.0,
+      "exclusive_pocso": 1.0
+    },
+    "pending": {
+      "rape_combined": 103.0,
+      "pocso_combined": 34.0,
+      "pocso_exclusive": 98.0,
+      "total": 235.0
+    },
+    "disposed": {
+      "2023": 163.0,
+      "2024": 89.0,
+      "2025": 109.0
+    },
+    "conviction_rate": {
+      "2023": 6.87,
+      "2024": 5.3,
+      "2025": 21.0
+    },
+    "since_inception": {
+      "instituted": 713.0,
+      "disposed": 489.0
+    },
+    "central_share_released_cr": 5.3200084
+  },
+  {
+    "state": "Uttar Pradesh",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 218.0,
+      "exclusive_pocso": 74.0
+    },
+    "pending": {
+      "rape_combined": 4634.0,
+      "pocso_combined": 30576.0,
+      "pocso_exclusive": 61339.0,
+      "total": 96549.0
+    },
+    "disposed": {
+      "2023": 14898.0,
+      "2024": 27640.0,
+      "2025": 14848.0
+    },
+    "conviction_rate": {
+      "2023": 26.49,
+      "2024": 25.11,
+      "2025": 25.22
+    },
+    "since_inception": {
+      "instituted": 184159.0,
+      "disposed": 91459.0
+    },
+    "central_share_released_cr": 294.6929608
+  },
+  {
+    "state": "Uttarakhand",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 4.0,
+      "exclusive_pocso": 0.0
+    },
+    "pending": {
+      "rape_combined": 383.0,
+      "pocso_combined": 827.0,
+      "pocso_exclusive": 0.0,
+      "total": 1210.0
+    },
+    "disposed": {
+      "2023": 383.0,
+      "2024": 437.0,
+      "2025": 290.0
+    },
+    "conviction_rate": {
+      "2023": 22.42,
+      "2024": 22.5,
+      "2025": 20.2
+    },
+    "since_inception": {
+      "instituted": 3024.0,
+      "disposed": 1930.0
+    },
+    "central_share_released_cr": 11.4596231
+  },
+  {
+    "state": "West Bengal",
+    "as_on": "30.04.2026",
+    "courts": {
+      "functional_ftsc": 8.0,
+      "exclusive_pocso": 8.0
+    },
+    "pending": {
+      "rape_combined": 0.0,
+      "pocso_combined": 0.0,
+      "pocso_exclusive": 5904.0,
+      "total": 5904.0
+    },
+    "disposed": {
+      "2023": 48.0,
+      "2024": 184.0,
+      "2025": 424.0
+    },
+    "conviction_rate": {
+      "2023": 1.0,
+      "2024": 2.0,
+      "2025": 11.0
+    },
+    "since_inception": {
+      "instituted": 5611.0,
+      "disposed": 457.0
+    },
+    "central_share_released_cr": 3.1080205
+  }
+]

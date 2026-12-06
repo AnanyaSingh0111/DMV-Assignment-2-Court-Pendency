@@ -1,0 +1,6 @@
+downloaded data/womenonrecord.csv
+Saved data/court_disposal_panel.csv (309, 20)
+downloaded context/ftsc/data.csv
+Saved data/ftsc_status.json 32 state records
+downloaded context/njdg/data.csv
+Saved data/njdg_snapshot.csv (36, 7)
